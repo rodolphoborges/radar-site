@@ -1,8 +1,34 @@
-# Radar de Integridade ANS · site público
+# Radar de Integridade Assistencial · site público
 
-Publicado em https://radarintegridade.com/ pelo GitHub Pages (endereço antigo: https://rodolphoborges.github.io/radar-site/) (branch `main`, pasta raiz).
+Site do projeto publicado pelo GitHub Pages (branch `main`, pasta raiz) no domínio próprio.
 
-- `/` · site do pitch (Projeto Transforma · Lean Six Sigma · Inovação)
-- `/dashboard/` · protótipo do Radar, aberto com a base de demonstração fictícia
+## Endereços
 
-Este repositório só tem a versão publicada. O código-fonte e a documentação ficam no repositório privado `transproject` (pastas `site-pitch/` e `dashboard/`). Para atualizar, copie essas pastas para cá: `site-pitch/*` na raiz e `dashboard/*` em `dashboard/`. Depois troque `../dashboard/index.html` por `dashboard/` no `index.html`.
+| Endereço | O que é |
+|---|---|
+| https://radarintegridade.com/ | Site do pitch (Projeto Transforma · Lean Six Sigma · Inovação). É o destino do QR code "Conheça o projeto" da apresentação. |
+| https://radarintegridade.com/dashboard/ | Protótipo do Radar, aberto com a base de demonstração fictícia. |
+| https://apresentacao.radarintegridade.com/ | Apresentação à banca, protegida por senha (repositório [`transforma`](https://github.com/rodolphoborges/transforma)). |
+
+`www.radarintegridade.com` e o endereço antigo `rodolphoborges.github.io/radar-site/` redirecionam para `https://radarintegridade.com/`.
+
+## Domínio
+
+- O arquivo `CNAME` (com `radarintegridade.com`) liga este repositório ao domínio. **Não apague**: sem ele o site volta para o endereço do GitHub.
+- O domínio está registrado na GoDaddy. DNS em uso:
+
+| Tipo | Nome | Valor |
+|---|---|---|
+| A | @ | 185.199.108.153 · 185.199.109.153 · 185.199.110.153 · 185.199.111.153 |
+| AAAA | @ | 2606:50c0:8000::153 · 2606:50c0:8001::153 · 2606:50c0:8002::153 · 2606:50c0:8003::153 |
+| CNAME | www | rodolphoborges.github.io |
+| CNAME | apresentacao | rodolphoborges.github.io |
+| TXT | _github-pages-challenge-rodolphoborges | verificação do domínio na conta do GitHub |
+
+- HTTPS é forçado em Settings → Pages ("Enforce HTTPS"). O certificado é renovado pelo GitHub automaticamente.
+
+## Atualização
+
+Este repositório é a versão em produção do site: edite aqui e faça commit; o Pages publica em cerca de 1 minuto.
+
+A pasta `site-pitch/` do projeto `transproject` é a origem histórica do site, mas está **desatualizada** em relação a este repositório (textos, imagens e o nome "Lean Six Sigma" foram corrigidos aqui). Não copie aquela pasta por cima desta sem comparar antes.

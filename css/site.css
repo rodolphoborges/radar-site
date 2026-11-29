@@ -292,6 +292,8 @@ section.alt { background: var(--bg-2); }
 
 footer { padding-block: 2rem; font-size: .84rem; color: var(--ink-3); border-top: 1px solid var(--line); }
 footer .wrap { display: flex; flex-wrap: wrap; gap: .6rem 1.5rem; justify-content: space-between; }
+footer a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+footer a:hover { color: var(--ink); }
 
 /* Revelar ao rolar (só com JS e sem redução de movimento) */
 .js .reveal { opacity: 0; transform: translateY(14px); transition: opacity .5s ease, transform .5s ease; }
