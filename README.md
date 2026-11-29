@@ -32,3 +32,13 @@ Site do projeto publicado pelo GitHub Pages (branch `main`, pasta raiz) no domí
 Este repositório é a versão em produção do site: edite aqui e faça commit; o Pages publica em cerca de 1 minuto.
 
 A pasta `site-pitch/` do projeto `transproject` é a origem histórica do site, mas está **desatualizada** em relação a este repositório (textos, imagens e o nome "Lean Six Sigma" foram corrigidos aqui). Não copie aquela pasta por cima desta sem comparar antes.
+
+## Material de entrega (`/download/`)
+
+https://radarintegridade.com/download/ entrega a apresentação para arquivo, protegida pela mesma senha da apresentação:
+
+- `download/files/*.bin`: arquivos cifrados (AES-256-GCM, PBKDF2-SHA-256 com 600.000 iterações, formato `RDR1`, o mesmo do `payload.bin`). São abertos no navegador; a senha não sai do computador. `check.bin` valida a senha antes de baixar.
+- Formatos: HTML offline completo (arquivo oficial, sem a chave do Radar Live), PPTX (slides em imagem, vídeos embutidos, notas), PDF (slides, páginas dos vídeos com a narração, notas) e os três vídeos em MP4.
+- `download/files/manifest.json` lista nome, tipo e tamanho de cada arquivo.
+
+Para atualizar, gere os arquivos de novo, cifre com a mesma senha e substitua os `.bin` e o `manifest.json`. Nunca envie as versões abertas para este repositório público.

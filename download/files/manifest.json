@@ -1,0 +1,38 @@
+{
+ "html": {
+  "name": "Radar-de-Integridade-Assistencial.html",
+  "mime": "text/html",
+  "size": 52930703,
+  "enc": 52930751
+ },
+ "pptx": {
+  "name": "Radar-de-Integridade-Assistencial.pptx",
+  "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+  "size": 42277988,
+  "enc": 42278036
+ },
+ "pdf": {
+  "name": "Radar-de-Integridade-Assistencial.pdf",
+  "mime": "application/pdf",
+  "size": 6169390,
+  "enc": 6169438
+ },
+ "v1": {
+  "name": "Radar-video-1-o-processo-hoje.mp4",
+  "mime": "video/mp4",
+  "size": 4929027,
+  "enc": 4929075
+ },
+ "v2": {
+  "name": "Radar-video-2-demonstracao.mp4",
+  "mime": "video/mp4",
+  "size": 20065366,
+  "enc": 20065414
+ },
+ "v3": {
+  "name": "Radar-video-3-depoimento-vivian-lepore.mp4",
+  "mime": "video/mp4",
+  "size": 11858940,
+  "enc": 11858988
+ }
+}

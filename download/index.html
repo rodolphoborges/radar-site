@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Material de entrega · Radar de Integridade Assistencial</title>
+<meta name="description" content="Material de entrega do Projeto Transforma: a apresentação do Radar de Integridade Assistencial em HTML, PowerPoint e PDF, e os vídeos. Acesso com senha.">
+<link rel="canonical" href="https://radarintegridade.com/download/">
+<link rel="icon" type="image/svg+xml" href="../img/radar-icone-app.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../img/radar-icone-32.png">
+<link rel="apple-touch-icon" href="../img/radar-icone-180.png">
+<script>
+  (function () {
+    var d = document.documentElement; d.className = 'js';
+    try { var t = localStorage.getItem('radar-site-tema'); if (t === 'dark' || t === 'light') d.setAttribute('data-theme', t); } catch (e) {}
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css">
+<style>
+  .dl-hero { background: var(--hero-bg); color: var(--hero-ink); padding-block: clamp(2.4rem, 6vw, 4.2rem) clamp(2rem, 5vw, 3.4rem); }
+  .dl-hero h1 { color: #fff; font-size: clamp(2rem, 4.6vw, 3.1rem); letter-spacing: -.02em; margin: .5rem 0 .8rem; }
+  .dl-hero h1 em { font-style: normal; color: var(--lime); }
+  .dl-hero p { color: var(--hero-ink-2); max-width: 62ch; font-size: 1.05rem; }
+  .dl-main { padding-block: 2.2rem 3.4rem; }
+  .gate { max-width: 560px; }
+  .gate form { display: flex; gap: .6rem; flex-wrap: wrap; margin-top: 1rem; }
+  .gate input { flex: 1 1 260px; font: inherit; font-size: 1rem; padding: .78rem 1rem; border-radius: 11px; border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink); }
+  .gate input:focus { outline: 3px solid color-mix(in srgb, var(--brand-2) 35%, transparent); border-color: var(--brand-2); }
+  .msg { margin-top: .7rem; font-size: .92rem; min-height: 1.3em; color: var(--ink-3); }
+  .msg.err { color: var(--danger); }
+  .files { display: none; }
+  .unlocked .gate { display: none; }
+  .unlocked .files { display: block; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; margin-top: 1.2rem; }
+  .file { display: flex; flex-direction: column; gap: .5rem; position: relative; }
+  .file.main { border-color: color-mix(in srgb, var(--brand-2) 55%, var(--line)); box-shadow: var(--shadow); }
+  .tag { align-self: flex-start; font: 600 .7rem var(--f-num); letter-spacing: .1em; text-transform: uppercase; padding: .28rem .55rem; border-radius: 6px; background: var(--ok-bg); color: var(--ok); }
+  .file h3 { font-size: 1.15rem; margin: .1rem 0 0; }
+  .file .meta { font: 500 .82rem var(--f-num); color: var(--ink-3); letter-spacing: .02em; }
+  .file p { margin: 0; }
+  .file .act { margin-top: auto; padding-top: .6rem; display: flex; align-items: center; gap: .8rem; }
+  .bar { flex: 1; height: 6px; border-radius: 6px; background: var(--bg-2); overflow: hidden; visibility: hidden; }
+  .bar i { display: block; height: 100%; width: 0; background: var(--brand-2); transition: width .2s; }
+  .busy .bar { visibility: visible; }
+  .state { font-size: .82rem; color: var(--ink-3); min-width: 5.5em; text-align: right; }
+  .done .state { color: var(--ok); font-weight: 600; }
+  .all { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin-top: 1.6rem; padding: 1.1rem 1.3rem; border-radius: var(--r); background: var(--bg-2); }
+  .all p { margin: 0; color: var(--ink-2); font-size: .94rem; flex: 1 1 320px; }
+  .howto { margin-top: 2.2rem; }
+  .howto h2 { font-size: 1.25rem; margin-bottom: .8rem; }
+  .howto ul { margin: 0; padding-left: 1.1rem; color: var(--ink-2); display: grid; gap: .45rem; }
+  .howto b { color: var(--ink); }
+  .btn[disabled] { opacity: .55; cursor: default; }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../" aria-label="Radar de Integridade Assistencial, voltar ao site">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64" width="24" height="24"><circle cx="32" cy="32" r="27" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="32" cy="32" r="15.5" fill="none" stroke="currentColor" stroke-width="2.5" opacity=".45"/><path d="M32 32 L32 5 A27 27 0 0 1 55.4 18.5 Z" fill="#b1d34b" opacity=".3"/><path d="M32 32 L55.4 18.5" stroke="#b1d34b" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="32" r="4" fill="currentColor"/><path d="M36.5 44.5 l4.6 4.6 l9.4 -10" fill="none" stroke="#b1d34b" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span><b>Radar de Integridade Assistencial</b><small>Projeto Transforma</small></span>
+    </a>
+  </div>
+</header>
+
+<main>
+  <section class="dl-hero">
+    <div class="wrap">
+      <p class="eyebrow">Projeto Transforma · Lean Six Sigma · Inovação</p>
+      <h1>Material de <em>entrega</em></h1>
+      <p>A apresentação à banca completa, com os vídeos e as narrações embutidos, em três formatos, e os vídeos em arquivos separados. É o material de documentação do projeto.</p>
+    </div>
+  </section>
+
+  <section class="dl-main">
+    <div class="wrap" id="app">
+      <div class="gate">
+        <h2>Acesso restrito</h2>
+        <p class="lead">Digite a mesma senha da apresentação. Os arquivos estão guardados criptografados e são abertos no seu navegador; a senha não é enviada a lugar nenhum.</p>
+        <form id="gate" autocomplete="off">
+          <label class="sr" for="pw" style="position:absolute;left:-9999px">Senha</label>
+          <input id="pw" type="password" placeholder="Senha" required autofocus>
+          <button class="btn btn-brand" type="submit" id="go">Entrar</button>
+        </form>
+        <p class="msg" id="msg" role="status" aria-live="polite"></p>
+      </div>
+
+      <div class="files">
+        <h2>Escolha o formato</h2>
+        <p class="lead">Os arquivos baixados já vêm abertos, prontos para arquivar junto com a documentação do projeto.</p>
+        <div class="grid">
+          <article class="card file main" data-id="html">
+            <span class="tag">Arquivo oficial · completo</span>
+            <h3>Apresentação interativa (HTML)</h3>
+            <p class="meta" data-meta></p>
+            <p>A apresentação exatamente como na banca: animações, radar, vídeos com narração em tela cheia, legendas, notas e modo apresentador. Abre no Chrome ou no Edge com dois cliques, <b>sem internet</b>.</p>
+            <div class="act"><button class="btn btn-brand" type="button">Baixar</button><span class="bar"><i></i></span><span class="state"></span></div>
+          </article>
+          <article class="card file" data-id="pptx">
+            <span class="tag">Padrão das equipes</span>
+            <h3>PowerPoint (PPTX)</h3>
+            <p class="meta" data-meta></p>
+            <p>Os 15 slides em alta resolução, idênticos à versão online, com os 3 vídeos embutidos (tocam dentro do PowerPoint) e as notas do apresentador em cada slide.</p>
+            <div class="act"><button class="btn btn-brand" type="button">Baixar</button><span class="bar"><i></i></span><span class="state"></span></div>
+          </article>
+          <article class="card file" data-id="pdf">
+            <span class="tag">Leitura e impressão</span>
+            <h3>PDF</h3>
+            <p class="meta" data-meta></p>
+            <p>25 páginas: os 15 slides, uma página por vídeo com quadros e a narração na íntegra, e o anexo com o roteiro e as notas do apresentador.</p>
+            <div class="act"><button class="btn btn-brand" type="button">Baixar</button><span class="bar"><i></i></span><span class="state"></span></div>
+          </article>
+          <article class="card file" data-id="v1">
+            <span class="tag">Vídeo · slide 3</span>
+            <h3>O processo hoje</h3>
+            <p class="meta" data-meta></p>
+            <p>Animação com narração: as duas listas de hospitais, a conferência manual e o que escapa dela.</p>
+            <div class="act"><button class="btn btn-brand" type="button">Baixar</button><span class="bar"><i></i></span><span class="state"></span></div>
+          </article>
+          <article class="card file" data-id="v2">
+            <span class="tag">Vídeo · slide 8</span>
+            <h3>Demonstração do Radar</h3>
+            <p class="meta" data-meta></p>
+            <p>O ciclo mensal no protótipo, com dados fictícios: das bases à decisão registrada e aos indicadores.</p>
+            <div class="act"><button class="btn btn-brand" type="button">Baixar</button><span class="bar"><i></i></span><span class="state"></span></div>
+          </article>
+          <article class="card file" data-id="v3">
+            <span class="tag">Vídeo · slide 13</span>
+            <h3>Depoimento de Vivian Lepore</h3>
+            <p class="meta" data-meta></p>
+            <p>A visão da área, pela sponsor do projeto (coordenação de cadastro de produtos e parametrização).</p>
+            <div class="act"><button class="btn btn-brand" type="button">Baixar</button><span class="bar"><i></i></span><span class="state"></span></div>
+          </article>
+        </div>
+
+        <div class="all">
+          <p><b>Baixar tudo:</b> os seis arquivos, um depois do outro. Se o navegador perguntar, permita vários downloads deste site.</p>
+          <button class="btn btn-lime" type="button" id="all">Baixar tudo</button>
+        </div>
+
+        <div class="howto">
+          <h2>Como abrir</h2>
+          <ul>
+            <li><b>HTML:</b> dê dois cliques no arquivo; ele abre no navegador. Clique em <i>Iniciar apresentação</i> e use → e ← para navegar. Nos slides com vídeo, o → abre o vídeo em tela cheia. Teclas úteis: <b>F</b> tela cheia, <b>P</b> painel do apresentador, <b>?</b> ajuda.</li>
+            <li><b>PPTX:</b> PowerPoint 2016 ou mais recente (ou PowerPoint online). Os vídeos tocam ao clicar sobre eles. As notas ficam abaixo de cada slide, no modo de exibição Normal.</li>
+            <li><b>PDF:</b> qualquer leitor de PDF. Os vídeos aparecem como quadros e texto; para assisti-los, use o HTML, o PPTX ou os arquivos de vídeo.</li>
+            <li>O Radar Live (QR code no celular da plateia) só funciona na apresentação online, em <a href="https://apresentacao.radarintegridade.com/">apresentacao.radarintegridade.com</a>.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Radar de Integridade Assistencial · Projeto Transforma · Certificação Lean Six Sigma</span>
+    <span><a href="../">Site do projeto</a> · <a href="https://apresentacao.radarintegridade.com/">Apresentação online</a></span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+  var app = document.getElementById('app'), form = document.getElementById('gate'), pwEl = document.getElementById('pw');
+  var msg = document.getElementById('msg'), goBtn = document.getElementById('go');
+  var password = null, manifest = null, enc = new TextEncoder();
+  var fmt = function (n) { return (n / 1048576).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) + ' MB'; };
+
+  async function key(pw, salt) {
+    var base = await crypto.subtle.importKey('raw', enc.encode(pw), 'PBKDF2', false, ['deriveKey']);
+    return crypto.subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt: salt, iterations: 600000 }, base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+  }
+  async function decrypt(buf, pw) {
+    var b = new Uint8Array(buf);
+    if (String.fromCharCode(b[0], b[1], b[2], b[3]) !== 'RDR1') throw new Error('formato');
+    var k = await key(pw, b.slice(4, 20));
+    return crypto.subtle.decrypt({ name: 'AES-GCM', iv: b.slice(20, 32) }, k, b.slice(32));
+  }
+  async function fetchBytes(url, total, onp) {
+    var r = await fetch(url, { cache: 'no-store' });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    if (!r.body || !r.body.getReader) return r.arrayBuffer();
+    var reader = r.body.getReader(), out = new Uint8Array(total), got = 0;
+    for (;;) {
+      var c = await reader.read(); if (c.done) break;
+      if (got + c.value.length > out.length) { var bigger = new Uint8Array(got + c.value.length); bigger.set(out); out = bigger; }
+      out.set(c.value, got); got += c.value.length; onp && onp(got / total);
+    }
+    return out.buffer.slice(0, got);
+  }
+
+  form.addEventListener('submit', async function (e) {
+    e.preventDefault();
+    var pw = pwEl.value; if (!pw) return;
+    goBtn.disabled = true; msg.className = 'msg'; msg.textContent = 'Verificando a senha…';
+    try {
+      var chk = await fetchBytes('files/check.bin', 64);
+      var plain = new TextDecoder().decode(await decrypt(chk, pw));
+      if (plain !== 'radar-ok') throw new Error('senha');
+      manifest = await (await fetch('files/manifest.json', { cache: 'no-store' })).json();
+      password = pw; pwEl.value = '';
+      document.querySelectorAll('.file').forEach(function (el) {
+        var f = manifest[el.dataset.id]; if (!f) { el.remove(); return; }
+        el.querySelector('[data-meta]').textContent = f.name + ' · ' + fmt(f.size);
+      });
+      app.classList.add('unlocked');
+      app.querySelector('.files h2').focus && app.querySelector('.files h2').setAttribute('tabindex', '-1');
+      app.querySelector('.files h2').focus();
+    } catch (err) {
+      msg.className = 'msg err';
+      msg.textContent = err && err.message === 'senha' || err.name === 'OperationError' ? 'Senha incorreta. Confira e tente de novo.' : 'Não foi possível verificar agora. Confira a conexão e tente de novo.';
+    } finally { goBtn.disabled = false; }
+  });
+
+  function save(blob, name) {
+    var url = URL.createObjectURL(blob), a = document.createElement('a');
+    a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 60000);
+  }
+  async function download(el) {
+    var f = manifest[el.dataset.id], btn = el.querySelector('button'), bar = el.querySelector('.bar i'), st = el.querySelector('.state');
+    if (el.classList.contains('busy')) return;
+    el.classList.remove('done'); el.classList.add('busy'); btn.disabled = true; bar.style.width = '0';
+    try {
+      st.textContent = 'baixando';
+      var buf = await fetchBytes('files/' + el.dataset.id + '.bin', f.enc, function (p) { bar.style.width = Math.round(p * 100) + '%'; st.textContent = Math.round(p * 100) + '%'; });
+      st.textContent = 'abrindo…';
+      var plain = await decrypt(buf, password);
+      save(new Blob([plain], { type: f.mime }), f.name);
+      el.classList.add('done'); st.textContent = 'pronto ✓';
+    } catch (err) {
+      st.textContent = 'falhou'; console.warn(err);
+    } finally { el.classList.remove('busy'); btn.disabled = false; }
+  }
+  document.querySelectorAll('.file button').forEach(function (b) { b.addEventListener('click', function () { download(b.closest('.file')); }); });
+  document.getElementById('all').addEventListener('click', async function () {
+    var all = this; all.disabled = true;
+    for (var el of document.querySelectorAll('.file')) { await download(el); await new Promise(function (r) { setTimeout(r, 900); }); }
+    all.disabled = false;
+  });
+})();
+</script>
+</body>
+</html>
