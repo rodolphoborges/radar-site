@@ -360,3 +360,14 @@ html.fly .fly-back.fly-on { display: block; position: sticky; top: calc(64px + e
 .member .area { display: block; font-weight: 500; color: var(--ink-2); font-size: .8rem; margin-top: .1rem; }
 .member p:last-child { margin: 0; font-size: .92rem; color: var(--ink-2); }
 @media (max-width: 760px) { .team { grid-template-columns: repeat(4, 1fr); gap: .7rem; } .team .member { grid-column: span 2; } .member { padding: 1.1rem .8rem; } .member .avatar { width: 64px; height: 64px; font-size: 1.15rem; } .member p:last-child { font-size: .84rem; } .team .member:last-child:nth-child(odd) { grid-column: 2 / span 2; } }
+
+/* Alinhamento com a apresentação: antes/depois e decisão da banca */
+.ba ul { list-style: none; margin: .9rem 0 0; padding: 0; display: grid; gap: .55rem; }
+.ba li { position: relative; padding-left: 1.5rem; color: var(--ink-2); }
+.ba li::before { content: "✳"; position: absolute; left: 0; top: 0; color: var(--accent-ink); }
+.ba-after { border-color: var(--lime); box-shadow: inset 0 0 0 1px var(--lime); }
+.ba-after li { color: var(--heading); font-weight: 600; }
+.decision { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin: 1.6rem 0 0; padding: 1rem 1.2rem; border: 2px solid var(--lime); border-radius: var(--r); font-size: 1.1rem; font-weight: 600; }
+.decision-lbl { background: var(--lime); color: #12301f; font-weight: 800; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; padding: .45rem .75rem; border-radius: 6px; }
+.decision b { color: var(--lime); }
+.decision > span:last-child { color: #fff; }
