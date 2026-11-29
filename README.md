@@ -1,6 +1,6 @@
 # Radar de Integridade ANS · site público
 
-Publicado em https://rodolphoborges.github.io/radar-site/ pelo GitHub Pages (o domínio radardeintegridade.com.br fica para depois) (branch `main`, pasta raiz).
+Publicado em https://radarintegridade.com/ pelo GitHub Pages (endereço antigo: https://rodolphoborges.github.io/radar-site/) (branch `main`, pasta raiz).
 
 - `/` · site do pitch (Projeto Transforma · Lean Six Sigma · Inovação)
 - `/dashboard/` · protótipo do Radar, aberto com a base de demonstração fictícia
